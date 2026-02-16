@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🍕 REESTOWRENT MANOO 🍕</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+        
+        body {
+            background: linear-gradient(45deg, #ff00ff, #00ffff, #ffff00, #ff0080);
+            background-size: 400% 400%;
+            animation: gradientShift 3s ease infinite;
+            font-family: "Comic Sans MS", "Papyrus", cursive;
+            color: #330033;
+        }
+        
+        @keyframes gradientShift {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+        
+        header {
+            text-align: center;
+            padding: 20px;
+            background: rgba(255, 0, 255, 0.7);
+            border: 5px dashed #0011ff;
+            transform: rotate(-2deg);
+        }
+        
+        h1 {
+            font-size: 4em;
+            color: #ffff00;
+            text-shadow: 3px 3px 0px #ff0080, 6px 6px 0px #00ffff;
+            letter-spacing: 3px;
+            animation: bounce 0.5s infinite;
+        }
+        
+        @keyframes bounce {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
+        }
+        
+        .tagline {
+            font-size: 2em;
+            color: #00ffff;
+            text-decoration: underline wavy;
+        }
+        
+        .welcome-video {
+            text-align: center;
+            margin: 20px 0;
+            background: #ffff00;
+            padding: 20px;
+            border: 5px solid #ff0080;
+            transform: skew(-5deg);
+        }
+        
+        iframe {
+            border: 3px dashed #ff0000;
+        }
+        
+        .menu-container {
+            max-width: 1200px;
+            margin: 40px auto;
+            padding: 20px;
+        }
+        
+        .category {
+            background: linear-gradient(135deg, #00ff00, #ffff00);
+            margin: 30px 0;
+            padding: 20px;
+            border-radius: 50px;
+            border: 5px solid #ff0080;
+            transform: rotate(1deg);
+        }
+        
+        .category h2 {
+            font-size: 3em;
+            color: #ff0000;
+            text-shadow: 2px 2px 0px #00ffff;
+            margin-bottom: 20px;
+        }
+        
+        .menu-items {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+        
+        .item {
+            background: #ffffff;
+            border: 3px dotted #00ff00;
+            padding: 15px;
+            transform: rotate(-3deg);
+            box-shadow: 5px 5px 0px rgba(255, 0, 0, 0.5);
+        }
+        
+        .item:nth-child(even) {
+            transform: rotate(3deg);
+            background: rgba(255, 0, 255, 0.2);
+        }
+        
+        .item-name {
+            font-size: 1.8em;
+            color: #ff0080;
+            font-weight: bold;
+            text-decoration: line-through overline;
+        }
+        
+        .item-price {
+            font-size: 1.5em;
+            color: #00ff00;
+            margin: 10px 0;
+        }
+        
+        .item-img {
+            width: 100%;
+            height: 150px;
+            object-fit: cover;
+            border: 3px solid #ffff00;
+            margin: 10px 0;
+            filter: hue-rotate(90deg) saturate(200%);
+            transform: scaleX(-1);
+        }
+        
+        .stars {
+            font-size: 3em;
+            letter-spacing: 10px;
+            color: #ff00ff;
+            animation: spin 2s linear infinite;
+        }
+        
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+        
+        .footer {
+            text-align: center;
+            padding: 30px;
+            background: #ff0080;
+            margin-top: 40px;
+            border-top: 5px solid #00ffff;
+            font-size: 1.5em;
+        }
+        
+        .blink {
+            animation: blink-animation 0.7s infinite;
+        }
+        
+        @keyframes blink-animation {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0; }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>🍕 WELCOM TO FUZZY'S REESTOWRENT 🍕</h1>
+        <p class="tagline">WERE THE FOOD IS ALWAYS SUPRISING!!1!</p>
+        <p style="font-size: 2em; margin-top: 10px;">Where Taste Comes 2nd!!! 🎉</p>
+    </header>
+    
+    <div class="welcome-video">
+        <h2>🎬 WATCH OUR INSPYRING VIEDO!! 🎬</h2>
+        <iframe width="560" height="315" src="https://www.youtube.com/embed/dQw4w9WgXcQ" frameborder="0" allowfullscreen></iframe>
+    </div>
+    
+    <div class="menu-container">
+        <!-- APPETIZERS SECTION -->
+        <div class="category">
+            <h2>🌟 APERTIZERS (or however you spell it) 🌟</h2>
+            <div class="menu-items">
+                <div class="item">
+                    <div class="item-name">DEEP FRIED MOTZARELLA STICKS</div>
+                    <div class="item-price">$4.99 (or maybe $5.99???)</div>
+                    <img src="https://images.unsplash.com/photo-1585238341710-4dd0de9e5a18?w=300&h=200&fit=crop" alt="cheese sticks" class="item-img">
+                    <p>Cheese sticks that are SO fried they might be dangeros!!!</p>
+                    <div class="stars">⭐⭐⭐✨⭐</div>
+                </div>
+                
+                <div class="item">
+                    <div class="item-name">CHICKIN TENDERS (NOT CHICKEN)</div>
+                    <div class="item-price">$5.99 - $6.99 - $7.99 (we dont know)</div>
+                    <img src="https://images.unsplash.com/photo-1562909895-adde69b64216?w=300&h=200&fit=crop" alt="chicken nuggets" class="item-img">
+                    <p>Golden and crunchy, taste like... something!</p>
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                </div>
+                
+                <div class="item">
+                    <div class="item-name">ONION RNGS (RING SHAPED ONIONS)</div>
+                    <div class="item-price">$3.50 or 3 for $9.99</div>
+                    <img src="https://images.unsplash.com/photo-1599599810694-e3f7327e3b1f?w=300&h=200&fit=crop" alt="onion rings" class="item-img">
+                    <p>Onion... but in a ring? Mind = BLOWN 🤯</p>
+                    <div class="stars">⭐⭐⭐</div>
+                </div>
+                
+                <div class="item">
+                    <div class="item-name">NACHOS WITH CHEES & STUFF</div>
+                    <div class="item-price">$7.99 (EXPENSIVE but WORTH it???)</div>
+                    <img src="https://images.unsplash.com/photo-1604103915486-e3830a4e38fa?w=300&h=200&fit=crop" alt="nachos" class="item-img">
+                    <p>Nachos with random toppings we had laying around</p>
+                    <div class="stars">⭐⭐⭐⭐</div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- MAIN COURSE SECTION -->
+        <div class="category" style="background: linear-gradient(135deg, #ff0000, #ffff00);">
+            <h2>🍔 MAIN COURESES 🍔</h2>
+            <div class="menu-items">
+                <div class="item">
+                    <div class="item-name">BURGUR (THE BLUE CHEESE SPECIAL)</div>
+                    <div class="item-price">$12.99</div>
+                    <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=300&h=200&fit=crop" alt="burger" class="item-img">
+                    <p>A patty between bread. Thats it. Maybe adds toppings idk</p>
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                </div>
+                
+                <div class="item">
+                    <div class="item-name">PASTA CARBOWLA (or Carbonara)</div>
+                    <div class="item-price">$11.99 + tax + extra fees + service charge</div>
+                    <img src="https://images.unsplash.com/photo-1612874742237-415c69f18d29?w=300&h=200&fit=crop" alt="pasta" class="item-img">
+                    <p>Noodles with cream sauce and bacon bits. Your welcome.</p>
+                    <div class="stars">⭐⭐⭐⭐</div>
+                </div>
+                
+                <div class="item">
+                    <div class="item-name">PIZZZA (with extra Z's for extra cheese)</div>
+                    <div class="item-price">$9.99 - $999.99 (depends on size)</div>
+                    <img src="https://images.unsplash.com/photo-1614707267537-b85faf00021e?w=300&h=200&fit=crop" alt="pizza" class="item-img">
+                    <p>Its round. It has cheese. Its pretee good I gess.</p>
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                </div>
+                
+                <div class="item">
+                    <div class="item-name">STEAK (we hope its beef)</div>
+                    <div class="item-price">$19.99 (FINNCY!!!)</div>
+                    <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=300&h=200&fit=crop" alt="steak" class="item-img">
+                    <p>Brown meat on plate. Comes with side salad or confusion.</p>
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- DESSERTS SECTION -->
+        <div class="category" style="background: linear-gradient(135deg, #ffff00, #ff00ff);">
+            <h2>🍰 DESERTS (the sweet stuff) 🍰</h2>
+            <div class="menu-items">
+                <div class="item">
+                    <div class="item-name">CHOCOLATE CAKE (MAYBE BROWN CAKE)</div>
+                    <div class="item-price">$4.99</div>
+                    <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=300&h=200&fit=crop" alt="chocolate cake" class="item-img">
+                    <p>Cake that is brown. Very chocklate-y if you like that.</p>
+                    <div class="stars">⭐⭐⭐⭐</div>
+                </div>
+                
+                <div class="item">
+                    <div class="item-name">ICE CREAM (FROZEN MILK STUFF)</div>
+                    <div class="item-price">$3.99 - $5.99 - FREEEEE!</div>
+                    <img src="https://images.unsplash.com/photo-1563805042-7684c019e157?w=300&h=200&fit=crop" alt="ice cream" class="item-img">
+                    <p>Cold and delicious. Pick from 47 flavers... or less.</p>
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                </div>
+                
+                <div class="item">
+                    <div class="item-name">CHEESECAKE (CAKE WITH CHEESE???)</div>
+                    <div class="item-price">$5.99</div>
+                    <img src="https://images.unsplash.com/photo-1530951387789-4c1017266635?w=300&h=200&fit=crop" alt="cheesecake" class="item-img">
+                    <p>Wait this actualy has cheese? WHO KNEW. Dont taste like cheese tho.</p>
+                    <div class="stars">⭐⭐⭐</div>
+                </div>
+                
+                <div class="item">
+                    <div class="item-name">DONUT HOLES (where do they go???)</div>
+                    <div class="item-price">$2.99 for a bag</div>
+                    <img src="https://images.unsplash.com/photo-1585080195519-c21dba34f57b?w=300&h=200&fit=crop" alt="donuts" class="item-img">
+                    <p>The holes from donuts. Dont ask us how we got them.</p>
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- BEVERAGES SECTION -->
+        <div class="category" style="background: linear-gradient(135deg, #00ffff, #ff0080);">
+            <h2>☕ DRINKS & BEVERAGES ☕</h2>
+            <div class="menu-items">
+                <div class="item">
+                    <div class="item-name">SODUH (COLAH? SPRITE? WHO NOSE)</div>
+                    <div class="item-price">$2.99 - $3.99 - $4.99</div>
+                    <img src="https://images.unsplash.com/photo-1601526224ca5c89f5b228cc7028403d4c5488442?w=300&h=200&fit=crop" alt="soda" class="item-img">
+                    <p>Brown juice that is bubbly. Makes you burp.</p>
+                    <div class="stars">⭐⭐⭐⭐</div>
+                </div>
+                
+                <div class="item">
+                    <div class="item-name">COFFE (HOT BEAN WATER)</div>
+                    <div class="item-price">$1.99 - $5.99 (for fancy stuff)</div>
+                    <img src="https://images.unsplash.com/photo-1541877944-fe21dfe9c386?w=300&h=200&fit=crop" alt="coffee" class="item-img">
+                    <p>Keeps you awake. Sometime tastes good???</p>
+                    <div class="stars">⭐⭐⭐</div>
+                </div>
+                
+                <div class="item">
+                    <div class="item-name">JUICE (FRUIT SQUEEZINGS)</div>
+                    <div class="item-price">$2.49</div>
+                    <img src="https://images.unsplash.com/photo-1600271886742-f049cd1f3f0f?w=300&h=200&fit=crop" alt="juice" class="item-img">
+                    <p>Orange juice or... other colors. We're not sure what they is.</p>
+                    <div class="stars">⭐⭐⭐⭐</div>
+                </div>
+                
+                <div class="item">
+                    <div class="item-name">WATER (FREE or $0.50 ???)</div>
+                    <div class="item-price">DEPENDS ON OUR MOOD</div>
+                    <img src="https://images.unsplash.com/photo-1556821552-5a566be93b4d?w=300&h=200&fit=crop" alt="water" class="item-img">
+                    <p>Wet. Comes in a cup. Sometimes cold, sometime room tempature.</p>
+                    <div class="stars">⭐⭐</div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <div class="footer">
+        <p class="blink">🎪 FUZZY'S REESTOWRENT - WERE FOOD HAPPENS 🎪</p>
+        <p>📞 Call us: 1-800-FOOD-NOW (or don't, we might not answer lol)</p>
+        <p>📍 Located at: That one place in the mall (ask someone)</p>
+        <p>⭐ "Best food we've ever tasted!" - Random Person</p>
+        <p style="margin-top: 20px; font-size: 3em;">🍕🍔🍟🌮🍰☕🍩</p>
+        <p class="blink" style="color: #ffff00; margin-top: 20px;">We may or may not have health permits!!!!</p>
+    </div>
+</body>
+</html>
